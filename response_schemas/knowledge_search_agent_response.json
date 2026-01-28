@@ -1,0 +1,56 @@
+{
+  "agent_name": "Knowledge Search Agent",
+  "agent_id": "6979feb288953e3309db3396",
+  "agent_purpose": "research",
+  "description": "Returns answers from PDF documents with source citations and confidence scores",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "answer": "string",
+      "sources": [
+        "any"
+      ],
+      "confidence": "number",
+      "relevant_chunks_count": "number",
+      "related_topics": [
+        "any"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "error",
+    "result": {
+      "answer": "No relevant information regarding the key findings from the quarterly report was found in the knowledge base.",
+      "sources": [],
+      "confidence": 0.0,
+      "relevant_chunks_count": 0,
+      "related_topics": []
+    },
+    "metadata": {
+      "agent_name": "Knowledge Search Agent",
+      "timestamp": "2024-06-09T17:26:13Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-28T12:19:49.186440",
+  "test_message_used": "Research a sample topic for testing",
+  "actual_test_response": {
+    "status": "error",
+    "result": {
+      "answer": "No relevant information regarding the key findings from the quarterly report was found in the knowledge base.",
+      "sources": [],
+      "confidence": 0.0,
+      "relevant_chunks_count": 0,
+      "related_topics": []
+    },
+    "metadata": {
+      "agent_name": "Knowledge Search Agent",
+      "timestamp": "2024-06-09T17:26:13Z"
+    }
+  },
+  "test_passed": true
+}

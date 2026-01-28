@@ -1,0 +1,77 @@
+{
+  "app_name": "KnowledgeSeek AI",
+  "app_description": "Document search and Q&A application with RAG",
+  "workflow_type": "single_agent",
+  "nodes": [
+    {
+      "id": "user_input",
+      "type": "Input",
+      "label": "User Question",
+      "nodeCategory": "input",
+      "position": {
+        "x": 100,
+        "y": 200
+      }
+    },
+    {
+      "id": "knowledge_search_agent",
+      "type": "Agent",
+      "label": "Knowledge Search Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6979feb288953e3309db3396",
+      "position": {
+        "x": 400,
+        "y": 200
+      }
+    },
+    {
+      "id": "search_output",
+      "type": "Output",
+      "label": "Answer with Citations",
+      "nodeCategory": "end",
+      "position": {
+        "x": 700,
+        "y": 200
+      }
+    }
+  ],
+  "edges": [
+    {
+      "source": "user_input",
+      "target": "knowledge_search_agent"
+    },
+    {
+      "source": "knowledge_search_agent",
+      "target": "search_output"
+    }
+  ],
+  "agents": [
+    {
+      "agent_id": "6979feb288953e3309db3396",
+      "name": "Knowledge Search Agent",
+      "type": "single",
+      "description": "Searches uploaded PDF documents using semantic retrieval, synthesizes accurate answers from relevant chunks, and provides source citations with confidence indicators",
+      "role": "Expert Document Search and Q&A Assistant",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.3,
+      "top_p": 1,
+      "has_knowledge_base": true,
+      "rag_id": "6979fea1b8b4bafdd0414473",
+      "rag_name": "knowledgeseekpdfdocumentsh5m9",
+      "trigger": "Search button on Search Interface",
+      "response_schema": "response_schemas/knowledge_search_agent_response.json"
+    }
+  ],
+  "knowledge_bases": [
+    {
+      "rag_id": "6979fea1b8b4bafdd0414473",
+      "rag_name": "knowledgeseekpdfdocumentsh5m9",
+      "name": "KnowledgeSeek PDF Documents",
+      "description": "Vector database for uploaded PDF documents with semantic search capabilities",
+      "used_by_agents": ["6979feb288953e3309db3396"]
+    }
+  ],
+  "created_at": "2026-01-28T00:00:00Z",
+  "updated_at": "2026-01-28T00:00:00Z"
+}

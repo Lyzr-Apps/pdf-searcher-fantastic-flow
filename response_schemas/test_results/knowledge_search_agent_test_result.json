@@ -1,0 +1,24 @@
+{
+  "agent_name": "Knowledge Search Agent",
+  "agent_id": "6979feb288953e3309db3396",
+  "test_message": "What are the key findings from the quarterly report?",
+  "expected_purpose": "research",
+  "timestamp": "2026-01-28T12:19:49.184231",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "error",
+    "result": {
+      "answer": "No relevant information regarding the key findings from the quarterly report was found in the knowledge base.",
+      "sources": [],
+      "confidence": 0.0,
+      "relevant_chunks_count": 0,
+      "related_topics": []
+    },
+    "metadata": {
+      "agent_name": "Knowledge Search Agent",
+      "timestamp": "2024-06-09T17:26:13Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"error\",\n  \"result\": {\n    \"answer\": \"No relevant information regarding the key findings from the quarterly report was found in the knowledge base.\",\n    \"sources\": [],\n    \"confidence\": 0.0,\n    \"relevant_chunks_count\": 0,\n    \"related_topics\": []\n  },\n  \"metadata\": {\n    \"agent_name\": \"Knowledge Search Agent\",\n    \"timestamp\": \"2024-06-09T17:26:13Z\"\n  }\n}"
+}

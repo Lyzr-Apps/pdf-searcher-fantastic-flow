@@ -1,0 +1,17 @@
+{
+  "workflow_created": true,
+  "agents_created": true,
+  "knowledge_bases_created": true,
+  "response_schemas_saved": true,
+  "agent_ids": {
+    "Knowledge Search Agent": "6979feb288953e3309db3396"
+  },
+  "knowledge_base_ids": {
+    "KnowledgeSeek PDF Documents": "6979fea1b8b4bafdd0414473"
+  },
+  "workflow_pattern": "single_agent_with_kb",
+  "total_agents": 1,
+  "total_knowledge_bases": 1,
+  "status": "complete",
+  "created_at": "2026-01-28T00:00:00Z"
+}
